@@ -1,0 +1,9 @@
+{
+  "name": "yoapi_plugin_mcserver_status",
+  "version": "1.0.0",
+  "description": "Minecraft 服务器状态查询插件",
+  "author": "WavesMan",
+  "priority": 50,
+  "dependencies": ["yoapi_plugin_log", "yoapi_plugin_openapi_base"],
+  "tags": ["minecraft", "server-status", "api"]
+}

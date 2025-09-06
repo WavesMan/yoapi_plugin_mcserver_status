@@ -1,0 +1,5 @@
+# 插件依赖声明
+fastapi>=0.104.0
+python-dotenv>=1.0.0
+mcstatus>=10.0.0
+aiohttp>=3.9.0
